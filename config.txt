@@ -1,0 +1,4 @@
+arrival_rate=30
+cooldown=50
+min_threshold=50
+max_threshold=80

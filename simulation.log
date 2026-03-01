@@ -1,0 +1,20 @@
+Time: 1000 | Servers: 10 | Queue: 516
+Time: 2000 | Servers: 5 | Queue: 253
+Time: 3000 | Servers: 2 | Queue: 136
+Time: 4000 | Servers: 1 | Queue: 71
+Time: 5000 | Servers: 1 | Queue: 28
+Time: 6000 | Servers: 1 | Queue: 0
+Time: 7000 | Servers: 1 | Queue: 0
+Time: 8000 | Servers: 1 | Queue: 0
+Time: 9000 | Servers: 1 | Queue: 0
+Time: 10000 | Servers: 1 | Queue: 0
+
+--- Simulation Summary ---
+Total simulation cycles: 10000
+Starting queue size: 1000
+Ending queue size: 0
+Task time range: 1 - 50
+Total requests processed/generated: 1000
+Servers added: 5
+Servers removed: 14
+Blocked requests (firewall): 0
